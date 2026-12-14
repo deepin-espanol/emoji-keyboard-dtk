@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=Emoji Keyboard
+Name[es]=Teclado de emojis
+GenericName=Emoji palette
+GenericName[es]=Paleta de emojis
+Comment=Pick emoji and type them into any application
+Comment[es]=Elige emojis y escríbelos en cualquier aplicación
+Exec=emoji-keyboard-dtk --palette
+Icon=emoji-keyboard-dtk
+Terminal=false
+Categories=Utility;
+Keywords=emoji;emoticon;smiley;keyboard;
+Keywords[es]=emoji;emoticono;teclado;
+StartupNotify=false
